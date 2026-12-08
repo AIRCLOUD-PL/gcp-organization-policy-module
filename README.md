@@ -4,7 +4,7 @@
 
 # gcp-organization-policy-module
 
-**GCP Organization Policy Terraform module — parameterised, google 6.x, CI-validated.**
+**GCP Organization Policy Terraform module — parameterised, google 8.x, CI-validated.**
 
 [![CI](https://github.com/AIRCLOUD-PL/gcp-organization-policy-module/actions/workflows/ci.yml/badge.svg)](https://github.com/AIRCLOUD-PL/gcp-organization-policy-module/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -25,7 +25,7 @@ Pin the module to a release tag:
 
 ```hcl
 module "org_policy" {
-  source = "git::https://github.com/AIRCLOUD-PL/gcp-organization-policy-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/gcp-organization-policy-module.git?ref=v2.0.0"
 
   # required inputs
   parent   = "..."
@@ -37,7 +37,7 @@ All inputs and outputs are listed in the generated reference below ([Inputs](#in
 
 ```hcl
 module "org_policy" {
-  source = "git::https://github.com/AIRCLOUD-PL/gcp-organization-policy-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/gcp-organization-policy-module.git?ref=v2.0.0"
 
   parent = "organizations/123456789012"
 
@@ -91,13 +91,13 @@ This module is licensed under the MIT License. See [LICENSE](LICENSE) for detail
 | Name | Version |
 | ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.0 |
-| <a name="requirement_google"></a> [google](#requirement\_google) | ~> 6.0 |
+| <a name="requirement_google"></a> [google](#requirement\_google) | ~> 8.0 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| <a name="provider_google"></a> [google](#provider\_google) | 6.50.0 |
+| <a name="provider_google"></a> [google](#provider\_google) | 8.12.0 |
 
 ## Modules
 
